@@ -45,7 +45,7 @@ body.guest-theme-malaga .guest-cover-image { background-image:url("../../images/
 .guest-cover-copy .eyebrow { color:#e4c5a5; }
 .guest-cover-copy h1 { margin:.5rem 0 1rem; color:white; font-size:clamp(3.2rem,7vw,6.6rem); line-height:.98; letter-spacing:-.06em; }
 .guest-cover-copy>p:last-child { max-width:32rem; margin:0; color:rgba(255,255,255,.82); font-size:1rem; line-height:1.7; }
-.guest-section { min-height:30rem; padding:4.5rem 1.5rem 6rem; background:var(--cream); }
+.guest-section { min-height:calc(100vh - 5rem); display:flex; align-items:center; padding:4rem 1.5rem; background:var(--cream); }
 .guest-panel { width:min(34rem,100%); margin:0 auto; padding:2.5rem; box-shadow:0 1rem 3rem rgba(37,39,32,.06); }
 .guest-panel h2 { margin:.15rem 0 .45rem; font-size:2rem; letter-spacing:-.04em; }
 .guest-intro,.guest-dashboard-lead { color:var(--muted); line-height:1.7; }
@@ -66,6 +66,50 @@ body.guest-theme-malaga .guest-cover-image { background-image:url("../../images/
 .guest-link-card>span:last-child { color:var(--muted); font-size:.76rem; line-height:1.5; }
 .guest-return { display:inline-block; margin-top:2rem; color:var(--olive); border-bottom-color:rgba(104,112,76,.35); font-size:.8rem; }
 .guest-signout { font-size:.68rem!important; }
+.baeza-reminder { margin:2rem 0; padding:1.5rem; background:var(--olive); color:#fff; }
+.baeza-reminder .eyebrow { margin-bottom:.35rem; color:#e7dfc8; }
+.baeza-reminder>h3 { margin:0 0 1rem; color:#fff; font-size:1.35rem; }
+.baeza-reminder-cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.baeza-reminder-card { position:relative; min-height:15rem; overflow:hidden; display:flex; flex-direction:column; justify-content:flex-end; padding:1rem; background:#252720; }
+.baeza-reminder-card>img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.baeza-reminder-card:after { content:""; position:absolute; inset:0; background:linear-gradient(0deg,rgba(24,27,22,.86),rgba(24,27,22,.06) 80%); }
+.baeza-reminder-card>div,.baeza-reminder-card>small { position:relative; z-index:1; }
+.baeza-reminder-card>div { margin-top:auto; }
+.baeza-reminder-card .reminder-label { margin:0 0 .25rem; color:#e7dfc8; font-size:.62rem; font-weight:700; letter-spacing:.12em; }
+.baeza-reminder-card h4 { margin:0 0 .4rem; color:#fff; font-size:1.2rem; }
+.baeza-reminder-card a { color:#fff; border-bottom-color:rgba(255,255,255,.55); font-size:.72rem; }
+.baeza-reminder-card small { margin-top:.8rem; color:rgba(255,255,255,.8); font-size:.55rem; line-height:1.4; }
+.baeza-guest-sections { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:0 0 2rem; }
+.baeza-guest-panel { padding:1.5rem; background:#fff; border:1px solid #ece9df; }
+.baeza-guest-panel h3 { margin:.2rem 0 .45rem; font-size:1.55rem; letter-spacing:-.035em; }
+.baeza-panel-intro { margin:0 0 1.1rem; color:var(--muted); font-size:.78rem; line-height:1.6; }
+.baeza-stay-group { padding:.65rem 0; border-top:1px solid #ece9df; }
+.baeza-stay-group h4 { margin:0 0 .2rem; color:var(--olive); font-size:.75rem; }
+.baeza-stay-group p { margin:0; color:var(--muted); font-size:.72rem; line-height:1.65; }
+.baeza-hotel-list { display:flex; flex-wrap:wrap; gap:.3rem .85rem; margin:.25rem 0 0; padding:0; list-style:none; }
+.baeza-hotel-list li { font-size:.72rem; line-height:1.6; }
+.baeza-hotel-list a { color:var(--olive); border-bottom-color:rgba(104,112,76,.35); }
+.baeza-restaurant-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.38rem 1rem; margin:.4rem 0 1rem; padding:0; list-style:none; }
+.baeza-restaurant-list li { display:flex; flex-direction:column; gap:.1rem; padding:.4rem 0; border-bottom:1px solid #ece9df; font-size:.72rem; line-height:1.45; }
+.baeza-restaurant-list li strong { color:var(--ink); }
+.baeza-restaurant-list li span { color:var(--muted); font-size:.67rem; }
+.baeza-directory-link { color:var(--olive); font-size:.7rem; }
 .guest-section [hidden] { display:none!important; }
-@media screen and (max-width: 980px) { .guest-cover-copy { padding-left:2.5rem; padding-right:2.5rem; }.guest-dashboard .guest-shortcuts { grid-template-columns:1fr; }.guest-link-card { min-height:10rem; } }
-@media screen and (max-width: 736px) { .guest-cover { min-height:27rem; }.guest-cover-copy { padding:8rem 1.5rem 3rem; }.guest-cover-copy h1 { font-size:3.5rem; }.guest-section { padding:3rem 1.2rem 4rem; }.guest-panel { padding:1.5rem; }.guest-dashboard-heading { align-items:flex-start; flex-direction:column; gap:1rem; }.guest-link-card { min-height:9rem; } }
+@media screen and (max-width: 980px) { .guest-cover-copy { padding-left:2.5rem; padding-right:2.5rem; }.guest-dashboard .guest-shortcuts { grid-template-columns:1fr; }.guest-link-card { min-height:10rem; }.baeza-guest-sections { grid-template-columns:1fr; } }
+@media screen and (max-width: 736px) { .guest-cover { min-height:27rem; }.guest-cover-copy { padding:8rem 1.5rem 3rem; }.guest-cover-copy h1 { font-size:3.5rem; }.guest-section { padding:3rem 1.2rem 4rem; }.guest-panel { padding:1.5rem; }.guest-dashboard-heading { align-items:flex-start; flex-direction:column; gap:1rem; }.guest-link-card { min-height:9rem; }.baeza-reminder { padding:1.25rem; }.baeza-restaurant-list { grid-template-columns:1fr; } }
+.malaga-activities { margin-top:3rem; }
+.malaga-activities-heading { margin-bottom:1.5rem; }
+.malaga-activities-heading h3 { margin:.25rem 0 .45rem; font-size:clamp(1.7rem,3vw,2.4rem); letter-spacing:-.04em; }
+.malaga-activities-heading>p:last-child { color:var(--muted); font-size:.88rem; }
+.malaga-activity-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.25rem; }
+.malaga-activity-card { overflow:hidden; background:#fff; border:1px solid #ece9df; }
+.malaga-activity-card figure { margin:0; background:#e9e7df; }
+.malaga-activity-card figure img { display:block; width:100%; height:15rem; object-fit:cover; }
+.malaga-activity-card figcaption { padding:.45rem .8rem; color:var(--muted); font-size:.58rem; line-height:1.5; }
+.malaga-activity-card figcaption a,.malaga-activity-copy>a { color:var(--olive); border-bottom-color:rgba(104,112,76,.35); }
+.malaga-activity-copy { padding:1.2rem 1.4rem 1.5rem; }
+.malaga-activity-copy .card-kicker { margin-bottom:.45rem; }
+.malaga-activity-copy h4 { margin:0 0 .55rem; font-size:1.25rem; }
+.malaga-activity-copy>p:not(.card-kicker) { margin:0 0 .9rem; color:var(--muted); font-size:.82rem; line-height:1.7; }
+.malaga-activity-copy>a { font-size:.74rem; }
+@media screen and (max-width: 736px) { .malaga-activity-grid { grid-template-columns:1fr; }.malaga-activity-card figure img { height:14rem; }.malaga-activity-copy { padding:1.15rem; } }

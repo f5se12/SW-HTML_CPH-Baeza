@@ -10,4 +10,4 @@ The source repository is [SW-HTML_CPH-Baeza](https://github.com/f5se12/SW-HTML_C
 
 The original template archive and demo page are excluded from version control. 
 
-This project was created to help my family and friends, and whoever is interested, to help discover where I come from.
+This project was created to help my family and friends, and whoever is interested, to help discover where I come from. https://rustdesk.com/
