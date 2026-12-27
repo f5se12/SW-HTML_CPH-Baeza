@@ -20,3 +20,52 @@ body { color: var(--ink); }
 .destination-section { background:var(--cream); }.destination-section .inner { padding-top:6rem; padding-bottom:6rem; }.destination-section h2 { font-size:clamp(2rem,4vw,3.25rem); letter-spacing:-.04em; }.places-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.25rem; }.place-card { display:flex; flex-direction:column; overflow:hidden; padding:0; border:1px solid #e7e4db; border-radius:0; background:#fff; }.place-card figure { margin:0; background:#e8e6dd; }.place-card figure img { display:block; width:100%; height:13rem; object-fit:cover; }.place-card figcaption { padding:.4rem .7rem; color:var(--muted); font-size:.6rem; }.place-card figcaption a,.place-copy>a,.place-links a { color:var(--olive); border-bottom-color:rgba(104,112,76,.35); }.place-copy { padding:1.35rem; }.place-copy .drive-time { margin-bottom:.55rem; }.place-copy h3 { margin:0 0 .65rem; font-size:1.35rem; }.place-copy p { margin:0 0 .9rem; color:var(--muted); font-size:.84rem; line-height:1.7; }.place-copy>a,.place-links a { font-size:.74rem; }.place-links { display:flex; flex-wrap:wrap; gap:.6rem 1rem; }.place-card-wide { grid-column:auto; }.places-photo-credit { margin:1.6rem 0 0; color:var(--muted); font-size:.68rem; }
 @media screen and (max-width: 980px) { .site-nav { padding:1rem 1.5rem; }.route-section .content { padding:4rem 2.5rem; }.cards.three { grid-template-columns:1fr; }.route-maps { grid-template-columns:1fr; }.places-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }.travel-card { min-height:0; }.site-footer { padding:1.5rem; } }
 @media screen and (max-width: 736px) { .site-nav { position:absolute; padding:1rem; }.site-nav nav { gap:.8rem; font-size:.58rem; }.brand { font-size:.68rem; }.brand span { display:none; }.banner .content.hero-copy { padding-top:4rem; }.hero-copy h1 { font-size:3.6rem; }.hero-copy .major { font-size:.95rem; }.hero-note { margin-top:2rem; }.intro-band .inner,.stay-section .inner,.final-note .inner,.activity-section .inner { padding:4rem 1.5rem; }.destination-section .inner { padding:4rem 1.5rem; }.route-line { gap:.55rem; font-size:.55rem; }.route-section .content { padding:3.5rem 1.5rem; }.activity-grid,.activity-notes,.places-grid { grid-template-columns:1fr; }.activity-card figure img { height:15rem; }.place-card figure img { height:15rem; }.activity-card-copy { padding:1.3rem; }.activity-notes article { padding:1.4rem; }.site-footer { flex-direction:column; font-size:.58rem; } }
+
+.guest-section { background:var(--cream); }
+.guest-section .inner { padding-top:6rem; padding-bottom:6rem; }
+.guest-panel { max-width:42rem; margin:2rem auto 0; padding:2rem; background:#fff; border:1px solid #e7e4db; text-align:left; }
+.guest-login { display:grid; gap:.65rem; }
+.guest-login label { color:var(--ink); font-size:.78rem; font-weight:700; }
+.guest-login input { width:100%; margin:0 0 .45rem; }
+.guest-login button,.guest-signout { background:var(--olive); border:0; color:white!important; box-shadow:none; }
+.guest-demo-note { margin:0 0 .5rem; color:var(--muted); font-size:.75rem; line-height:1.6; }
+.guest-login-error { margin:0; color:var(--rust); font-size:.8rem; }
+.guest-welcome h3 { font-size:1.5rem; }
+.guest-shortcuts { display:grid; gap:.75rem; margin:1.2rem 0 1.5rem; }
+.guest-shortcuts a { display:flex; justify-content:space-between; padding:1rem; color:var(--olive); background:var(--cream); border:1px solid #ece9df; }
+.guest-section [hidden] { display:none!important; }
+@media screen and (max-width: 736px) { .site-nav nav { gap:.45rem; font-size:.52rem; }.guest-section .inner { padding:4rem 1.5rem; }.guest-panel { padding:1.4rem; } }
+
+.guest-nav { position:absolute; }
+.guest-cover { position:relative; min-height:31rem; display:flex; align-items:flex-end; overflow:hidden; background:#494b3d; color:#fff; }
+.guest-cover-image { position:absolute; inset:0; background:url("../../images/Baeza_banner.jpg") center 55%/cover no-repeat; }
+body.guest-theme-malaga .guest-cover-image { background-image:url("../../images/places/malaga.jpg"); }
+.guest-cover-shade { position:absolute; inset:0; background:linear-gradient(90deg,rgba(24,27,22,.75),rgba(24,27,22,.12)),linear-gradient(0deg,rgba(24,27,22,.34),transparent 65%); }
+.guest-cover-copy { position:relative; z-index:1; width:min(80rem,100%); margin:0 auto; padding:9rem 5rem 4rem; }
+.guest-cover-copy .eyebrow { color:#e4c5a5; }
+.guest-cover-copy h1 { margin:.5rem 0 1rem; color:white; font-size:clamp(3.2rem,7vw,6.6rem); line-height:.98; letter-spacing:-.06em; }
+.guest-cover-copy>p:last-child { max-width:32rem; margin:0; color:rgba(255,255,255,.82); font-size:1rem; line-height:1.7; }
+.guest-section { min-height:30rem; padding:4.5rem 1.5rem 6rem; background:var(--cream); }
+.guest-panel { width:min(34rem,100%); margin:0 auto; padding:2.5rem; box-shadow:0 1rem 3rem rgba(37,39,32,.06); }
+.guest-panel h2 { margin:.15rem 0 .45rem; font-size:2rem; letter-spacing:-.04em; }
+.guest-intro,.guest-dashboard-lead { color:var(--muted); line-height:1.7; }
+.guest-login { margin-top:1.5rem; }
+.guest-login input { min-height:2.8rem; padding:.55rem .7rem; border:1px solid #dcd9cf; background:#fff; }
+.guest-login button { margin-top:.4rem; }
+.guest-demo-note { margin:1.1rem 0 0; font-size:.68rem; }
+.guest-dashboard { width:min(68rem,100%); margin:0 auto; }
+.guest-dashboard-heading { display:flex; align-items:flex-end; justify-content:space-between; gap:2rem; }
+.guest-dashboard-heading h2 { margin:0; font-size:clamp(2rem,4vw,3.2rem); letter-spacing:-.05em; }
+.guest-period { color:var(--rust); }
+.guest-dashboard-lead { max-width:38rem; margin:1rem 0 2rem; }
+.guest-dashboard .guest-shortcuts { grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin:0; }
+.guest-link-card { min-height:13rem; display:flex; flex-direction:column; align-items:flex-start; padding:1.5rem; background:#fff; border:1px solid #ece9df; color:var(--ink); transition:transform .2s ease, box-shadow .2s ease; }
+.guest-link-card:hover { transform:translateY(-3px); box-shadow:0 .8rem 2rem rgba(37,39,32,.08); }
+.guest-link-number { color:var(--rust); font-size:.7rem; letter-spacing:.12em; }
+.guest-link-card strong { margin:auto 0 .5rem; font-size:1.15rem; }
+.guest-link-card>span:last-child { color:var(--muted); font-size:.76rem; line-height:1.5; }
+.guest-return { display:inline-block; margin-top:2rem; color:var(--olive); border-bottom-color:rgba(104,112,76,.35); font-size:.8rem; }
+.guest-signout { font-size:.68rem!important; }
+.guest-section [hidden] { display:none!important; }
+@media screen and (max-width: 980px) { .guest-cover-copy { padding-left:2.5rem; padding-right:2.5rem; }.guest-dashboard .guest-shortcuts { grid-template-columns:1fr; }.guest-link-card { min-height:10rem; } }
+@media screen and (max-width: 736px) { .guest-cover { min-height:27rem; }.guest-cover-copy { padding:8rem 1.5rem 3rem; }.guest-cover-copy h1 { font-size:3.5rem; }.guest-section { padding:3rem 1.2rem 4rem; }.guest-panel { padding:1.5rem; }.guest-dashboard-heading { align-items:flex-start; flex-direction:column; gap:1rem; }.guest-link-card { min-height:9rem; } }

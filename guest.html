@@ -1,0 +1,85 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+	<title>Guest area | Paraíso Interior</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<meta name="description" content="A guest guide to the visit to Baeza." />
+	<link rel="stylesheet" href="assets/css/main.css" />
+	<link rel="stylesheet" href="assets/css/travel.css" />
+	<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+</head>
+<body class="is-preload">
+<div id="wrapper" class="divided">
+	<header class="site-nav guest-nav">
+		<a class="brand" href="index.html"><span id="guest-brand-city">BAEZA</span> <span id="guest-brand-region">· ANDALUCÍA</span></a>
+		<nav aria-label="Guest navigation"><a href="index.html">Back to the guide</a></nav>
+	</header>
+
+	<section class="guest-cover">
+		<div class="guest-cover-image" role="img" aria-label="View across the historic city of Baeza"></div>
+		<div class="guest-cover-shade"></div>
+		<div class="guest-cover-copy">
+			<p class="eyebrow" id="guest-cover-eyebrow">A LITTLE SPACE FOR OUR GUESTS</p>
+			<h1 id="guest-cover-title">Your Andalucía<br>visit starts here.</h1>
+			<p id="guest-cover-description">Sign in to find your city guide, practical details and a few ideas for your time in the south.</p>
+		</div>
+	</section>
+
+	<main class="guest-section" id="guest-main">
+		<div class="guest-panel guest-gate" id="guest-gate">
+			<p class="eyebrow">GUEST ACCESS</p>
+			<h2>Welcome in.</h2>
+			<p class="guest-intro">Enter the guest details to open your visit dashboard.</p>
+			<form class="guest-login" id="guest-login">
+				<label for="guest-name">Username</label>
+				<input id="guest-name" name="guest-name" type="text" autocomplete="username" required />
+				<label for="guest-code">Code</label>
+				<input id="guest-code" name="guest-code" type="password" autocomplete="current-password" required />
+				<p class="guest-login-error" id="guest-login-error" role="alert" hidden>That username or code didn’t match. Please try again.</p>
+				<button class="button" type="submit">Open guest area <span aria-hidden="true">↗</span></button>
+			</form>
+			<p class="guest-demo-note">A practice sign-in for this visual design project. It does not provide real privacy.</p>
+		</div>
+
+		<div class="guest-dashboard guest-dashboard-malaga" id="guest-malaga" aria-live="polite" hidden>
+			<div class="guest-dashboard-heading">
+				<div><p class="eyebrow">WELCOME TO MÁLAGA</p><h2 tabindex="-1">Sea air, city days<span class="guest-period">.</span></h2></div>
+				<button class="button guest-signout" type="button">Sign out</button>
+			</div>
+			<p class="guest-dashboard-lead">Start in the old town, wander down to the waterfront, and leave a little room for a long lunch. Here are a few lovely ways to spend your time in Málaga.</p>
+			<div class="guest-shortcuts">
+				<a class="guest-link-card" href="https://www.spain.info/en/destination/malaga/" target="_blank" rel="noopener"><span class="guest-link-number">01</span><strong>Explore the old town</strong><span>Visit the Alcazaba, Roman Theatre and cathedral ↗</span></a>
+				<a class="guest-link-card" href="https://www.spain.info/en/route/malaga-two-days/" target="_blank" rel="noopener"><span class="guest-link-number">02</span><strong>Find your art fix</strong><span>Picasso, Thyssen and the city’s creative side ↗</span></a>
+				<a class="guest-link-card" href="https://www.spain.info/en/route/malaga-two-days/" target="_blank" rel="noopener"><span class="guest-link-number">03</span><strong>Follow the sea</strong><span>La Malagueta, Muelle Uno and a seaside stroll ↗</span></a>
+			</div>
+			<a class="guest-return" href="https://www.spain.info/en/destination/malaga/" target="_blank" rel="noopener">See Málaga’s official visitor guide <span aria-hidden="true">→</span></a>
+		</div>
+
+		<div class="guest-dashboard guest-dashboard-baeza" id="guest-baeza" aria-live="polite" hidden>
+			<div class="guest-dashboard-heading">
+				<div><p class="eyebrow">WELCOME TO BAEZA</p><h2 tabindex="-1">Make yourself at home<span class="guest-period">.</span></h2></div>
+				<button class="button guest-signout" type="button">Sign out</button>
+			</div>
+			<p class="guest-dashboard-lead">A few useful starting points for your visit. Take a look around, then let the days unfold.</p>
+			<div class="guest-shortcuts">
+				<a class="guest-link-card" href="index.html#journey"><span class="guest-link-number">01</span><strong>Getting to Baeza</strong><span>Flights, buses, trains and driving routes ↗</span></a>
+				<a class="guest-link-card" href="index.html#stay"><span class="guest-link-number">02</span><strong>Explore nearby</strong><span>Úbeda, Jaén, Granada and more ↗</span></a>
+				<a class="guest-link-card" href="index.html#do"><span class="guest-link-number">03</span><strong>Things to do</strong><span>Historic streets, local flavours and day trips ↗</span></a>
+			</div>
+			<a class="guest-return" href="index.html">Return to the full Baeza guide <span aria-hidden="true">→</span></a>
+		</div>
+	</main>
+
+	<footer class="site-footer"><span>PARAÍSO INTERIOR</span><span><a href="index.html">Back to the Baeza travel guide ↗</a></span></footer>
+</div>
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.scrollex.min.js"></script>
+<script src="assets/js/jquery.scrolly.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/guest-area.js"></script>
+</body>
+</html>
