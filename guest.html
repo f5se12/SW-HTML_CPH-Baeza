@@ -14,8 +14,8 @@
 	<main class="guest-section" id="guest-main">
 		<div class="guest-panel guest-gate" id="guest-gate">
 			<p class="eyebrow">GUEST ACCESS</p>
-			<h2>Welcome in.</h2>
-			<p class="guest-intro">Enter the guest details to open your visit dashboard.</p>
+			<h2>Welcome!</h2>
+			<p class="guest-intro"></p>
 			<form class="guest-login" id="guest-login">
 				<label for="guest-name">Username</label>
 				<input id="guest-name" name="guest-name" type="text" autocomplete="username" required />
@@ -24,12 +24,12 @@
 				<p class="guest-login-error" id="guest-login-error" role="alert" hidden>That username or code didn’t match. Please try again.</p>
 				<button class="button" type="submit">Open guest area <span aria-hidden="true">↗</span></button>
 			</form>
-			<p class="guest-demo-note">A practice sign-in for this visual design project. It does not provide real privacy.</p>
+			<p class="guest-demo-note"></p>
 		</div>
 
 		<div class="guest-dashboard guest-dashboard-malaga" id="guest-malaga" aria-live="polite" hidden>
 			<div class="guest-dashboard-heading">
-				<div><p class="eyebrow">WELCOME TO MÁLAGA</p><h2 tabindex="-1">Sea air, city days<span class="guest-period">.</span></h2></div>
+				<div><p class="eyebrow">WELCOME TO MÁLAGA</p><h2 tabindex="-1">Sea air, sunny days<span class="guest-period">.</span></h2></div>
 				<button class="button guest-signout" type="button">Sign out</button>
 			</div>
 			<p class="guest-dashboard-lead">Use Málaga as your base for sea, mountains and memorable little towns. These are some of our favourite day-out ideas around the province.</p>
@@ -100,29 +100,53 @@
 
 		<div class="guest-dashboard guest-dashboard-baeza" id="guest-baeza" aria-live="polite" hidden>
 			<div class="guest-dashboard-heading">
-				<div><p class="eyebrow">WELCOME TO BAEZA</p><h2 tabindex="-1">Make yourself at home<span class="guest-period">.</span></h2></div>
+				<div><p class="eyebrow">SAVE THE DATE</p><h2 tabindex="-1">Elvira's Baptism<span class="guest-period">.</span></h2></div>
 				<button class="button guest-signout" type="button">Sign out</button>
 			</div>
-			<p class="guest-dashboard-lead">A few useful starting points for your visit. Take a look around, then let the days unfold.</p>
+			<p class="guest-dashboard-lead">Take a look around, then let the days unfold.</p>
 			<section class="baeza-reminder" aria-labelledby="baeza-reminder-title">
-				<p class="eyebrow">A DATE TO REMEMBER</p>
-				<h3 id="baeza-reminder-title">The celebration</h3>
+				<p class="eyebrow">DAY PLAN · 11 JULY</p>
+				<h3 id="baeza-reminder-title">Schedule &amp; locations</h3>
 				<div class="baeza-reminder-cards">
 					<article class="baeza-reminder-card">
 						<img src="images/guest/iglesia-san-pablo-baeza.png" alt="The stone Gothic facade of Iglesia de San Pablo in Baeza" loading="lazy">
-						<div><p class="reminder-label">CHURCH · 12:45 · 11 JULY</p><h4>Iglesia de San Pablo</h4><a href="https://www.google.com/maps/search/?api=1&amp;query=Iglesia+de+San+Pablo%2C+Baeza" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>
+						<div><p class="reminder-label">CEREMONY · 12:45</p><h4>Iglesia de San Pablo</h4><p class="reminder-address">Calle San Pablo, 1 · Baeza</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Iglesia+de+San+Pablo%2C+Calle+San+Pablo+1%2C+Baeza" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>
 						</article>
 					<article class="baeza-reminder-card">
 						<img src="images/guest/la-clave-baeza.webp" alt="Dining room at Bar Restaurante La Clave in Baeza" loading="lazy">
-						<div><p class="reminder-label">FOOD · 14:00 · 11 JULY</p><h4>Restaurante La Clave</h4><a href="https://www.google.com/maps/search/?api=1&amp;query=Bar+Restaurante+La+Clave%2C+Baeza" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>
+						<div><p class="reminder-label">LUNCH · 14:00</p><h4>Restaurante La Clave (TO BE CONFIRMED)</h4><p class="reminder-address">Avenida Alcalde Puche Pardo, 9 · Baeza</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante+La+Clave%2C+Avenida+Alcalde+Puche+Pardo+9%2C+Baeza" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>
 						</article>
 				</div>
+				<div class="baeza-day-details">
+					<p class="reminder-label">BETWEEN CEREMONY &amp; LUNCH</p>
+					<p>Walking directions from Iglesia de San Pablo to Restaurante La Clave.</p>
+					<iframe title="Google Maps walking directions from Iglesia de San Pablo to Restaurante La Clave in Baeza" src="https://maps.google.com/maps?saddr=Iglesia+de+San+Pablo%2C+Calle+San+Pablo+1%2C+Baeza&amp;daddr=Restaurante+La+Clave%2C+Avenida+Alcalde+Puche+Pardo+9%2C+Baeza&amp;dirflg=w&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+					<a href="https://www.google.com/maps/dir/?api=1&amp;origin=Iglesia+de+San+Pablo%2C+Calle+San+Pablo+1%2C+Baeza&amp;destination=Restaurante+La+Clave%2C+Avenida+Alcalde+Puche+Pardo+9%2C+Baeza&amp;travelmode=walking" target="_blank" rel="noopener">Open walking route in Google Maps ↗</a>
+				</div>
 			</section>
+			<div class="baeza-event-support">
+				<section class="baeza-guest-panel" aria-labelledby="baeza-rsvp-title">
+					<p class="eyebrow">LET US KNOW</p>
+					<h3 id="baeza-rsvp-title">RSVP &amp; guest details</h3>
+					<p class="baeza-panel-intro"><strong>Please reply by 1 May.</strong> Confirm privately with the hosts, and share whether you’ll attend, any dietary needs or accessibility requests, and if you need help with transport.</p>
+				</section>
+				<section class="baeza-guest-panel" aria-labelledby="baeza-practical-title">
+					<p class="eyebrow">A LITTLE PREPARATION</p>
+					<h3 id="baeza-practical-title">For a July day</h3>
+					<p class="baeza-panel-intro">July in Baeza is usually hot and sunny. Bring water and sun protection, and wear comfortable shoes for the cobbled streets.</p>
+					<p class="baeza-dress-code"><span>Dress code</span><strong>Elegant</strong></p>
+				</section>
+				<section class="baeza-guest-panel" aria-labelledby="baeza-contact-title">
+					<p class="eyebrow">QUESTIONS OR LAST-MINUTE HELP</p>
+					<h3 id="baeza-contact-title">Contact Josefine</h3>
+					<p class="baeza-panel-intro">If you get lost or need help on the day, contact details for Josefine will be shared with guests privately.</p>
+				</section>
+			</div>
 			<div class="baeza-guest-sections">
 				<section class="baeza-guest-panel" aria-labelledby="baeza-stay-title">
 					<p class="eyebrow">A PLACE TO LAND</p>
 					<h3 id="baeza-stay-title">Where to stay</h3>
-					<p class="baeza-panel-intro">A quick directory of hotels by official category, followed by rural stays.</p>
+					<p class="baeza-panel-intro">A quick directory of hotels by booking.com rating, followed by rural stays.</p>
 					<div class="baeza-stay-group"><h4>4★ hotels</h4><ul class="baeza-hotel-list">
 						<li><a href="https://www.booking.com/hotel/es/puertadelalunabaeza.en-gb.html" target="_blank" rel="noopener">Hotel Puerta de la Luna ↗</a></li>
 						<li><a href="https://www.booking.com/hotel/es/trh-baeza.en-gb.html" target="_blank" rel="noopener">Hotel TRH Ciudad de Baeza ↗</a></li>
@@ -154,28 +178,22 @@
 					<h3 id="baeza-eat-title">Where to eat</h3>
 					<p class="baeza-panel-intro">A first pass at restaurants and casual spots around town; we can narrow it down together.</p>
 					<ul class="baeza-restaurant-list">
-						<li><strong>Vandelvira</strong><span>Creative, contemporary cooking rooted in Jaén’s ingredients.</span></li>
+						<li><strong>Vandelvira</strong><span>2* restaurant. Creative, contemporary cooking rooted in Jaén’s ingredients.</span></li>
 						<li><strong>Juanito</strong><span>A long-running family restaurant for traditional local dishes and olive oil.</span></li>
-						<li><strong>Restaurante El Torreón</strong><span>Classic Baeza dining beside the historic centre.</span></li>
+						<li><strong>Restaurante El Torreón</strong><span>Classic Baeza dining beside the historic centre. Only for tapas at its big terrace</span></li>
 						<li><strong>Restaurante Palacio de Gallego</strong><span>Regional cooking in a restored historic building.</span></li>
 						<li><strong>Acebuche</strong><span>Seasonal Andalusian flavours with extra virgin olive oil in focus.</span></li>
 						<li><strong>Taberna Canela en Rama</strong><span>A relaxed taberna serving updated Andalusian favourites.</span></li>
-						<li><strong>La Barbería</strong><span>Casual bar and restaurant for tapas and a laid-back meal.</span></li>
-						<li><strong>Tasca Burladero</strong><span>A traditional-style tasca for tapas and hearty plates.</span></li>
-						<li><strong>Señorío de Baeza</strong><span>The restaurant at Hotel TRH, convenient for a central meal.</span></li>
-						<li><strong>Méndez Café / Bakery</strong><span>Coffee, baked goods and an easy daytime stop.</span></li>
-						<li><strong>Ajedrea</strong><span>A small, creative taberna with Jaén roots and seasonal specials.</span></li>
+						<li><strong>La Barbería</strong><span>Restaurant for grill and wine at its interior patio.</span></li>
+						<li><strong>Tasca Burladero</strong><span>A traditional-style tasca.</span></li>
+						<li><strong>Señorío de Baeza</strong><span>The restaurant at Hotel TRH.</span></li>
+						<li><strong>Méndez Café / Bakery</strong><span>Coffee, baked goods and an easy daytime stop for breakfast.</span></li>
+						<li><strong>Ajedrea</strong><span>A small, creative taberna with Jaén roots and seasonal specials. (Francis favourite)</span></li>
 						<li><strong>El Pájaro</strong><span>Traditional recipes reworked with market produce and vegetables from its own garden.</span></li>
 					</ul>
 					<a class="baeza-directory-link" href="https://turismo.baeza.net/en/restaurants/" target="_blank" rel="noopener">Browse Baeza’s official food directory ↗</a>
 				</section>
 			</div>
-			<div class="guest-shortcuts">
-				<a class="guest-link-card" href="index.html#journey"><span class="guest-link-number">01</span><strong>Getting to Baeza</strong><span>Flights, buses, trains and driving routes ↗</span></a>
-				<a class="guest-link-card" href="index.html#stay"><span class="guest-link-number">02</span><strong>Explore nearby</strong><span>Úbeda, Jaén, Granada and more ↗</span></a>
-				<a class="guest-link-card" href="index.html#do"><span class="guest-link-number">03</span><strong>Things to do</strong><span>Historic streets, local flavours and day trips ↗</span></a>
-			</div>
-			<a class="guest-return" href="index.html">Return to the full Baeza guide <span aria-hidden="true">→</span></a>
 		</div>
 	</main>
 
